@@ -14,6 +14,8 @@ Generalist. Bootstrapped and funded founder. I like building stuff.
 
 | Project | What it is |
 | --- | --- |
+| [**stremio-cache-reset**](https://github.com/dan-dr/stremio-cache-reset) | Stremio addon that clears episode or movie caches in AIOStreams Redis and plays a status video. |
+| [**qmk_modules**](https://github.com/dan-dr/qmk_modules) | Dan's QMK community modules |
 | [**aquarium**](https://github.com/dan-dr/aquarium) | Per-hotkey language routing for Aqua Voice on macOS |
 | [**qmk_userspace**](https://github.com/dan-dr/qmk_userspace) | My custom keyboardsm QMK keymaps and tools |
 | [**tweet-unyeet**](https://github.com/dan-dr/tweet-unyeet) | Chrome extension that saves recently viewed tweets from your X home timeline |
